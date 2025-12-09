@@ -564,7 +564,7 @@ function Sidebar({
         <div className="sidebar-avatar" />
         <div>
           <p className="sidebar-greeting">Hi,</p>
-          <p className="sidebar-name">Ahmad Fauzi</p>
+          <p className="sidebar-name">DarkFeline</p>
         </div>
       </div>
 
